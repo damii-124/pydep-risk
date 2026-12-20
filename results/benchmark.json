@@ -1,0 +1,255 @@
+{
+ "cases": [
+  {
+   "agree": 11,
+   "case": "c01_direct_urllib3",
+   "direct": 1,
+   "findings": 11,
+   "findings_by_min_path_length": {
+    "1": 11
+   },
+   "findings_direct": 11,
+   "only_pip_audit": 0,
+   "only_pip_audit_ids": [],
+   "only_pydeprisk": 0,
+   "only_pydeprisk_ids": [],
+   "packages": 1,
+   "pip_audit_findings": 11,
+   "plan": [
+    {
+     "action": "update_direct",
+     "package": "urllib3",
+     "target": "2.8.0"
+    }
+   ],
+   "range_check_disagreements": 0,
+   "replay_identical": true,
+   "seconds": 9.5,
+   "validation": {
+    "baseline_tests": "passed",
+    "candidate_tests": "passed",
+    "outcomes": [
+     {
+      "detail": "advisories gone, tests pass",
+      "package": "urllib3",
+      "remaining_advisories": [],
+      "status": "fixed"
+     }
+    ],
+    "pip_check": "passed",
+    "resolver_error": "",
+    "rounds": 1,
+    "seconds": 5.638579833001131
+   }
+  },
+  {
+   "agree": 13,
+   "case": "c02_transitive_requests",
+   "direct": 1,
+   "findings": 13,
+   "findings_by_min_path_length": {
+    "1": 4,
+    "2": 9
+   },
+   "findings_direct": 4,
+   "only_pip_audit": 0,
+   "only_pip_audit_ids": [],
+   "only_pydeprisk": 0,
+   "only_pydeprisk_ids": [],
+   "packages": 5,
+   "pip_audit_findings": 13,
+   "plan": [
+    {
+     "action": "blocked_by_dependent",
+     "package": "idna",
+     "target": "3.15"
+    },
+    {
+     "action": "update_direct",
+     "package": "requests",
+     "target": "2.33.0"
+    },
+    {
+     "action": "blocked_by_dependent",
+     "package": "urllib3",
+     "target": "2.8.0"
+    }
+   ],
+   "range_check_disagreements": 0,
+   "replay_identical": true,
+   "seconds": 14.5,
+   "validation": {
+    "baseline_tests": "passed",
+    "candidate_tests": "passed",
+    "outcomes": [
+     {
+      "detail": "advisories gone, tests pass",
+      "package": "idna",
+      "remaining_advisories": [],
+      "status": "fixed"
+     },
+     {
+      "detail": "advisories gone, tests pass",
+      "package": "requests",
+      "remaining_advisories": [],
+      "status": "fixed"
+     },
+     {
+      "detail": "advisories gone, tests pass",
+      "package": "urllib3",
+      "remaining_advisories": [],
+      "status": "fixed"
+     }
+    ],
+    "pip_check": "passed",
+    "resolver_error": "",
+    "rounds": 1,
+    "seconds": 8.084490249995724
+   }
+  },
+  {
+   "agree": 2,
+   "case": "c03_flask_stack",
+   "direct": 1,
+   "findings": 2,
+   "findings_by_min_path_length": {
+    "1": 2
+   },
+   "findings_direct": 2,
+   "only_pip_audit": 0,
+   "only_pip_audit_ids": [],
+   "only_pydeprisk": 0,
+   "only_pydeprisk_ids": [],
+   "packages": 6,
+   "pip_audit_findings": 2,
+   "plan": [
+    {
+     "action": "update_direct",
+     "package": "flask",
+     "target": "3.1.3"
+    }
+   ],
+   "range_check_disagreements": 0,
+   "replay_identical": true,
+   "seconds": 13.9,
+   "validation": {
+    "baseline_tests": "not_run",
+    "candidate_tests": "not_run",
+    "outcomes": [
+     {
+      "detail": "advisories gone; no test command supplied",
+      "package": "flask",
+      "remaining_advisories": [],
+      "status": "not_verifiable"
+     }
+    ],
+    "pip_check": "passed",
+    "resolver_error": "",
+    "rounds": 1,
+    "seconds": 6.678478082998481
+   }
+  },
+  {
+   "agree": 20,
+   "case": "c04_pinned_lock",
+   "direct": 5,
+   "findings": 21,
+   "findings_by_min_path_length": {
+    "1": 21
+   },
+   "findings_direct": 21,
+   "only_pip_audit": 0,
+   "only_pip_audit_ids": [],
+   "only_pydeprisk": 1,
+   "only_pydeprisk_ids": [
+    "CVE-2024-39689"
+   ],
+   "packages": 5,
+   "pip_audit_findings": 20,
+   "plan": [
+    {
+     "action": "update_direct",
+     "package": "certifi",
+     "target": "2026.10.18"
+    },
+    {
+     "action": "blocked_by_dependent",
+     "package": "idna",
+     "target": "3.15"
+    },
+    {
+     "action": "update_direct",
+     "package": "requests",
+     "target": "2.33.0"
+    },
+    {
+     "action": "blocked_by_dependent",
+     "package": "urllib3",
+     "target": "2.8.0"
+    }
+   ],
+   "range_check_disagreements": 1,
+   "replay_identical": true,
+   "seconds": 18.3,
+   "validation": {
+    "baseline_tests": "passed",
+    "candidate_tests": "passed",
+    "outcomes": [
+     {
+      "detail": "advisories gone, tests pass",
+      "package": "certifi",
+      "remaining_advisories": [],
+      "status": "fixed"
+     },
+     {
+      "detail": "advisories gone, tests pass",
+      "package": "idna",
+      "remaining_advisories": [],
+      "status": "fixed"
+     },
+     {
+      "detail": "advisories gone, tests pass",
+      "package": "requests",
+      "remaining_advisories": [],
+      "status": "fixed"
+     },
+     {
+      "detail": "advisories gone, tests pass",
+      "package": "urllib3",
+      "remaining_advisories": [],
+      "status": "fixed"
+     }
+    ],
+    "pip_check": "passed",
+    "resolver_error": "",
+    "rounds": 2,
+    "seconds": 11.63781162500527
+   }
+  },
+  {
+   "agree": 0,
+   "case": "c05_clean_control",
+   "direct": 1,
+   "findings": 0,
+   "findings_by_min_path_length": {},
+   "findings_direct": 0,
+   "only_pip_audit": 0,
+   "only_pip_audit_ids": [],
+   "only_pydeprisk": 0,
+   "only_pydeprisk_ids": [],
+   "packages": 1,
+   "pip_audit_findings": 0,
+   "plan": [],
+   "range_check_disagreements": 0,
+   "replay_identical": true,
+   "seconds": 4.6,
+   "validation": null
+  }
+ ],
+ "meta": {
+  "advisory_source": "osv.dev /v1/query (snapshots in benchmark/snapshots)",
+  "pip_audit": "pip-audit 2.10.1",
+  "python": "3.11.9",
+  "run_at": "2026-12-20T16:17:37+00:00"
+ }
+}
